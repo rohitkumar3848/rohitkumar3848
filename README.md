@@ -2,8 +2,17 @@
 <h1 align="center">Hi 👋, I'm Rohit Kumar</h1>
 
 <!-- #################################################################### -->
-<h3 align="center">A Passionate full-stack developer</h3>
-<p align="left">I’m <strong>Rohit Kumar</strong>, a passionate software engineer with a keen interest in full-stack development. Currently, I’m working on projects using the <strong>MERN stack</strong> and always eager to learn and grow in the tech world. I enjoy solving problems, collaborating on open-source projects, and developing web applications that make a difference. Looking for opportunities where I can contribute, learn, and grow.</p>
+<h3 align="center">A Passionate Software Developer</h3>
+<p align="left">
+Hi, I’m <strong>Rohit Kumar</strong> — a Java Backend Developer with 1.5+ years of experience building scalable, fault-tolerant backend systems.<br/>
+I hold an MCA in Computer Science (2024) from MMMUT Gorakhpur and currently work as a Custom Software Engineer (AASE) at <strong>Accenture</strong>.<br/>
+Previously, I worked at <strong>TCS</strong> on Spring Boot microservices, enterprise migrations, CI/CD pipelines, and batch job monitoring.<br/>
+I began my journey at <strong>Aquimo Sports</strong>, contributing to geolocation APIs, WebSocket real-time updates, Redis caching, and load testing for a B2C gaming platform.<br/>
+My core stack includes <strong>Java, Spring Boot, Microservices, REST APIs, MySQL, MongoDB, Redis, Kafka, Docker, Kubernetes, and AWS</strong>.<br/>
+I actively use <strong>Git, GitHub Actions, Jenkins, Maven, and Postman</strong> to streamline testing, builds, and reliable deployments.<br/>
+As a consistent problem solver, I have solved <strong>700+ DSA problems</strong> across LeetCode, GeeksforGeeks, and HackerRank.<br/>
+Always open to collaborating on backend engineering, system design, and open-source Java projects!
+</p>
 <br/>
  
 
@@ -15,7 +24,7 @@
 <!-- GitHub Trophies with Custom Styling -->
 <p align="left">
   <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
-    <img src="https://github-profile-trophy.vercel.app/?username=rohitkumar3848&theme=onedark&no-frame=true&margin-w=15" alt="rohitkumar3848 GitHub Trophies" />
+    <img src="https://vercel.app" alt="rohitkumar3848 GitHub Trophies" />
   </a>
 </p>
 
@@ -37,17 +46,17 @@
   <!-- Left Side: About Me Text -->
   <div style="flex: 1; padding-right: 20px; text-align: left;">
     <ul>
-      <li>🚀 Gaining solid experience in <strong>MERN stack projects</strong> and eagerly tackling DSA problems.</li>
-      <li>🌱 Currently learning <strong>App Development</strong> and enhancing my skills in Data Structures & Algorithms.</li>
-      <li>👯 Looking to collaborate on exciting <strong>App Development</strong> projects!</li>
-      <li>🤝 Open to help with any <strong>MERN stack challenges</strong> or DSA topics.</li>
-      <li>👨‍💻 All of my projects are available at <a href="https://portfolio-jqso.onrender.com" target="_blank"><strong>Portfolio</strong></a></li>
-      <li>🤝 feel free to connect! <a href="https://www.linkedin.com/in/rohitkumar3848/" target="_blank">LinkedIn</a></li>
-      <li>💬 Ask me about <strong>MERN Stack & DSA.</strong></li>
-      <li>📫 Reach me at <strong>rohitkumard2003@gmail.com</strong></li>
-      <li>📄 Know about my experiences: <a href="https://drive.google.com/file/d/1-d2t462WUgJYHvYG0_ItW2LVbmXEnwuE/view" target="_blank"><strong>Resume</strong></a></li>
-      <li>⚡ Fun fact: <strong>I’m like a human debugger—always finding problems, whether in code or in life! 😆</strong></li>
-    </ul>
+  <li>🚀 Building scalable backend systems as a <strong>Java Backend Developer (AASE @Accenture | Ex-TCS, Ex-Aquimo)</strong>.</li>
+  <li>🌱 Currently deepening my skills in <strong>Distributed Systems, Microservices, Kafka, Docker, Kubernetes & AWS</strong>.</li>
+  <li>👯 Looking to collaborate on exciting <strong>Java Backend & System Design</strong> projects!</li>
+  <li>🤝 Open to help with <strong>Spring Boot, REST APIs, CI/CD workflows</strong>, or <strong>DSA</strong> topics.</li>
+  <li>👨‍💻 All of my projects are available at <a href="https://portfolio-jqso.onrender.com" target="_blank"><strong>Portfolio</strong></a></li>
+  <li>🤝 Feel free to connect! <a href="https://www.linkedin.com/in/rohitkumar3848/" target="_blank"><strong>LinkedIn</strong></a></li>
+  <li>💬 Ask me about <strong>Java, Spring Boot, Microservices & 700+ DSA.</strong></li>
+  <li>📫 Reach me at <strong>rohitkumard2003@gmail.com</strong></li>
+  <li>📄 Know about my experiences: <a href="https://drive.google.com/file/d/1Dnk68jR8YjGW9-b86Is1Ph5_7mg3FnWS/view" target="_blank"><strong>Resume</strong></a></li>
+  <li>⚡ Fun fact: <strong>I’m like a human debugger—always finding problems, whether in code or in life! 😆</strong></li>
+</ul>
   </div>
 </div>
 </br>
